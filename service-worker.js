@@ -1,4 +1,4 @@
-const CACHE = "racs-central-shell-v1";
+const CACHE = "racs-central-shell-v2";
 const BASE = self.registration.scope;
 const LOCAL = ["index.html", "manifest.webmanifest", "icons/racs-192.png", "icons/racs-512.png", "icons/apple-touch-icon.png", "icons/racs-icon.svg"];
 const CDN_HOSTS = new Set(["cdn.jsdelivr.net", "cdnjs.cloudflare.com", "unpkg.com"]);

@@ -1,0 +1,19 @@
+DASHBOARD CENTRAL RACS · INSTALACIÓN
+
+WINDOWS PORTABLE
+Descomprime todo el ZIP y ejecuta RACSCentral.exe. Conserva los archivos juntos en la carpeta.
+
+WINDOWS INSTALABLE
+Ejecuta RACSCentral-Instalador.exe. Se instala para tu usuario y puedes crear accesos directos desde el instalador.
+
+ANDROID Y IPHONE (PWA)
+El ZIP PWA se debe publicar en un servidor HTTPS privado/interno autorizado por la organización. Android: abre la dirección en Chrome y elige Instalar. iPhone: abre la dirección en Safari, toca Compartir y elige Añadir a pantalla de inicio. El paquete no es un APK de Play Store ni una IPA de App Store.
+
+FLUJO DE DATOS Y RESPALDO
+El dashboard central guarda reportes, fotos importadas, decisiones, listas y configuración en el almacenamiento local del navegador/dispositivo; no los envía a un servidor ni sincroniza automáticamente entre PC y teléfonos. Para trasladar el estado, usa «Respaldo completo» e «Importar» en el otro dispositivo. Antes de cambiar desde tu HTML actual, exporta un respaldo completo y restáuralo en esta app.
+
+DEPENDENCIAS Y MODO SIN CONEXIÓN
+La interfaz PWA y sus datos locales se pueden abrir sin conexión después de la primera visita. Los gráficos, el visor IFC (librerías Three.js/web-ifc/WASM), la lectura/plantilla Excel y las exportaciones PDF/PPT usan librerías externas. El PWA guarda Chart.js y las librerías de esos CDNs a medida que se usan con conexión, pero para el primer uso de cada función se necesita internet. El modelo IFC que seleccionas se procesa en el dispositivo.
+
+PRIVACIDAD
+El dashboard está configurado con nombres, contratistas y datos de un proyecto concreto. Aloja el paquete móvil solo en un servidor interno/privado aprobado; no lo publiques en un hosting público.

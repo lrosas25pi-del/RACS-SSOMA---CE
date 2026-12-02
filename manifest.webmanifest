@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Dashboard Central RACS · SSOMA",
+  "short_name": "RACS Central",
+  "description": "Consolidación local, seguimiento y validación central de reportes RAC.",
+  "lang": "es-PE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F4F6FA",
+  "theme_color": "#004B87",
+  "icons": [
+    { "src": "./icons/racs-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/racs-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
